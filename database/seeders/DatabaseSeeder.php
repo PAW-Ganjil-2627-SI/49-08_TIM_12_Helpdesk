@@ -25,6 +25,7 @@ class DatabaseSeeder extends Seeder
             KategoriSeeder::class,
             ArtikelSeeder::class,
             AsetSeeder::class,
+            TeknisiSeeder::class,
         ]);
 
         // 2. Seed Akun Admin Helpdesk
